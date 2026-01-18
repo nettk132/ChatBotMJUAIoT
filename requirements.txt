@@ -1,0 +1,34 @@
+# CSMJU Robot - Dependencies
+# ============================
+
+# Computer Vision
+opencv-python>=4.8.0
+ultralytics>=8.0.0  # YOLOv8
+
+# Speech Recognition
+SpeechRecognition>=3.10.0
+PyAudio>=0.2.13
+
+# Text-to-Speech
+gTTS>=2.4.0
+edge-tts>=6.1.0
+
+# LLM - Local
+ollama>=0.1.0
+
+# LLM - Remote APIs (optional)
+google-generativeai>=0.3.0  # Google Gemini
+openai>=1.0.0               # OpenAI GPT
+
+# Audio Playback
+pygame>=2.5.0
+
+# Utilities
+numpy>=1.24.0
+
+# =========================
+# RPi-specific (optional)
+# =========================
+# Install on Raspberry Pi only:
+# sudo apt install -y python3-picamera2
+# pip install picamera2

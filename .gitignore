@@ -1,0 +1,122 @@
+# ==========================
+# CSMJU Robot - .gitignore
+# ==========================
+
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==========================
+# IDE & Editors
+# ==========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ==========================
+# OS Generated Files
+# ==========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ==========================
+# Project Specific
+# ==========================
+
+# Temporary audio files
+temp_audio/
+*.mp3
+*.wav
+
+# Log files
+logs/
+*.log
+
+# Model files (large files)
+*.pt
+*.onnx
+*.pth
+*.weights
+*.caffemodel
+!yolov8n.pt
+
+# YOLO cache
+runs/
+
+# ==========================
+# Environment & Secrets
+# ==========================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# PyCharm
+*.iml
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Mypy
+.mypy_cache/
+
+# ==========================
+# Docker
+# ==========================
+.docker/
+docker-compose.override.yml
+
+# ==========================
+# AIoT / Large Data Folders
+# ==========================
+AIoT/
+datasets/
+data/
